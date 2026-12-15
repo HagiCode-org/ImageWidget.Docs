@@ -1,5 +1,5 @@
 // The one place that holds the site domain and the outbound product links.
-// The production domain is not decided yet; `imagewidget.hagicode.com` is the planned address (see AGENTS.md, deployment status).
+// Served by the Cloudflare Worker `imagewidget-docs` on this custom domain (see AGENTS.md, deployment status).
 export const SITE_URL = "https://imagewidget.hagicode.com"
 export const SITE_BASE = "/"
 

@@ -40,7 +40,7 @@ jobs:
         run: pnpm run check:registry
 
       - name: Unit tests
-        run: pnpm run test:sidebar
+        run: pnpm run test:sidebar && pnpm run test:warm-deployment-domains
 
       - name: Build and verify docs
         run: pnpm run build:ci

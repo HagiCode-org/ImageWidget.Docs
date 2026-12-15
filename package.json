@@ -36,6 +36,7 @@
     "test:blog-i18n-completeness": "node --test ./tests/blog-i18n-completeness.test.mjs",
     "test:generate-i18n-resources": "node --test ./tests/generate-i18n-resources.test.mjs",
     "test:sidebar": "node --test ./tests/sidebar.test.mjs",
+    "test:warm-deployment-domains": "node --test ./tests/warm-deployment-domains.test.mjs",
     "check:registry": "node scripts/check-registry-neutrality.mjs",
     "test:registry": "node --test scripts/check-registry-neutrality.node-test.mjs"
   },
