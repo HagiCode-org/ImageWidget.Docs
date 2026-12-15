@@ -1,0 +1,7 @@
+site:
+  title: Image Widget Docs
+  description: "Image Widget documentation: how to pick the images, add the widget to your Android home screen, and use the QR scanner."
+social:
+  githubRepository: GitHub repository
+languageSelect:
+  accessibleLabel: Select language

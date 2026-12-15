@@ -1,0 +1,26 @@
+---
+title: "Install and add the widget"
+description: "Install Image Widget, choose your images and add the widget to your Android home screen."
+sidebar:
+  order: 1
+---
+
+import PlayStoreNote from "@/components/PlayStoreNote.astro"
+import { RELEASES_URL } from "../../../../../site.config.mjs"
+
+## Get the app
+
+Image Widget is Android only.
+
+<PlayStoreNote locale="en-US" />
+
+Until it is on Google Play, download the APK from <a href={RELEASES_URL}>GitHub Releases</a> and install it by hand: stable versions are attached when a release is published, and a rolling `dev` pre-release is updated for every change under `app/`. These are sideloaded APKs.
+
+## Add the widget
+
+1. Open the app and choose your images, up to 10.
+2. Long-press the home screen and open Widgets.
+3. Pick Image Widget and place it where you want it.
+4. Tap `<` or `>` on the widget to switch images.
+
+If taps do nothing right after adding the widget, leave edit mode and tap again. See the limits in the [product overview](/en-US/product-overview/).

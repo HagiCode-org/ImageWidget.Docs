@@ -1,0 +1,19 @@
+---
+import { PLAY_STORE_LIVE, PLAY_STORE_URL } from "../../site.config.mjs"
+
+interface Props {
+  locale: "zh-CN" | "en-US"
+}
+
+const { locale } = Astro.props
+const zh = locale === "zh-CN"
+---
+{
+  PLAY_STORE_LIVE ? (
+    <p>
+      <a href={PLAY_STORE_URL}>{zh ? "在 Google Play 上获取 Image Widget" : "Get Image Widget on Google Play"}</a>
+    </p>
+  ) : (
+    <p>{zh ? "Google Play 商店页面还没有上架，上架后这里会出现下载链接。" : "The Google Play listing is not live yet. The download link will appear here once it is."}</p>
+  )
+}

@@ -1,0 +1,7 @@
+site:
+  title: Image Widget 文档
+  description: "Image Widget 文档：如何选择图片、把小组件添加到 Android 主屏幕，以及如何使用二维码扫描。"
+social:
+  githubRepository: GitHub 仓库
+languageSelect:
+  accessibleLabel: 选择语言

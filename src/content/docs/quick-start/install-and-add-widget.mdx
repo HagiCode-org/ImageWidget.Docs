@@ -1,0 +1,26 @@
+---
+title: "安装并添加小组件"
+description: "安装 Image Widget，选择图片，把小组件添加到 Android 主屏幕。"
+sidebar:
+  order: 1
+---
+
+import PlayStoreNote from "@/components/PlayStoreNote.astro"
+import { RELEASES_URL } from "../../../../site.config.mjs"
+
+## 获取应用
+
+Image Widget 只支持 Android。
+
+<PlayStoreNote locale="zh-CN" />
+
+在 Google Play 上架之前，可以从 <a href={RELEASES_URL}>GitHub 发布页</a>下载 APK 手动安装：正式版在发布时提供，每次 `app/` 目录有改动还会更新一个滚动的 `dev` 预发布版。这些是侧载的 APK。
+
+## 添加小组件
+
+1. 打开应用，选择你的图片，最多 10 张。
+2. 长按主屏幕，打开“小组件”。
+3. 选择 Image Widget，放到想要的位置。
+4. 点小组件上的 `<` 或 `>` 切换图片。
+
+如果刚添加小组件时点击没有切换图片，先退出编辑模式再点，见[产品概览](/product-overview/)里的限制。
