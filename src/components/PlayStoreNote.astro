@@ -1,5 +1,5 @@
 ---
-import { PLAY_STORE_LIVE, PLAY_STORE_URL } from "../../site.config.mjs"
+import { PLAY_INTERNAL_TEST_URL, PLAY_STORE_LIVE, PLAY_STORE_URL } from "../../site.config.mjs"
 
 interface Props {
   locale: "zh-CN" | "en-US"
@@ -14,6 +14,10 @@ const zh = locale === "zh-CN"
       <a href={PLAY_STORE_URL}>{zh ? "在 Google Play 上获取 Image Widget" : "Get Image Widget on Google Play"}</a>
     </p>
   ) : (
-    <p>{zh ? "Google Play 商店页面还没有上架，上架后这里会出现下载链接。" : "The Google Play listing is not live yet. The download link will appear here once it is."}</p>
+    <p>
+      {zh ? "应用还没有在 Google Play 正式上架，目前通过内测提供：" : "The app is not on Google Play yet. It is available through an internal test: "}
+      <a href={PLAY_INTERNAL_TEST_URL}>{zh ? "加入 Google Play 内测" : "join the Google Play internal test"}</a>
+      {zh ? "。请用已加入内测名单的 Google 账号打开链接，按页面提示加入测试后安装。" : ". Open the link with a Google account that is on the tester list, join the test, then install."}
+    </p>
   )
 }

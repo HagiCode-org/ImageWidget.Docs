@@ -26,7 +26,7 @@ pnpm run i18n:check   # locale audit
 
 ## Google Play link
 
-`site.config.mjs` holds `PLAY_STORE_URL` (built from the package id `org.hagicode.imagewidget`) and `PLAY_STORE_LIVE`. While `PLAY_STORE_LIVE` is `false`, the pages show "coming soon". Set it to `true` when the listing is published; no page needs to change.
+`site.config.mjs` holds `PLAY_STORE_URL` (built from the package id `org.hagicode.imagewidget`) and `PLAY_STORE_LIVE`. While `PLAY_STORE_LIVE` is `false`, the pages link to the Google Play internal test (`PLAY_INTERNAL_TEST_URL`) instead. Set it to `true` when the listing is published; no page needs to change.
 
 ## License
 

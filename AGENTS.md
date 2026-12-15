@@ -9,7 +9,7 @@ This repository is the documentation site of Image Widget (`repos/image-widget`)
 ## Rules
 
 - All outbound product links (repository, releases, issues, Google Play) live in `site.config.mjs`. Pages import them; do not write the addresses in pages.
-- The Google Play listing is not published yet (`PLAY_STORE_LIVE = false`). Do not describe the app as available on Google Play until it is, and flip the flag only when the listing is live.
+- The Google Play listing is not published yet (`PLAY_STORE_LIVE = false`); until it is, the pages link to the internal test (`PLAY_INTERNAL_TEST_URL`). Do not describe the app as available on Google Play until it is, and flip the flag only when the listing is live.
 - Product facts come from `repos/image-widget` (`README.md`, `PRODUCT.md`, `docs/play-store/`). Do not invent features.
 - Chinese is the content baseline (root route); add the matching `en-US` page under `src/content/docs/en-US/`.
 - The production domain `imagewidget.hagicode.com` is planned, not deployed. No deployment workflow exists yet; the `Dockerfile` serves the built site with nginx for a Local Coolify deployment.

@@ -13,3 +13,7 @@ export const ISSUES_URL = "https://github.com/HagiCode-org/image-widget/issues"
 export const ANDROID_PACKAGE_ID = "org.hagicode.imagewidget"
 export const PLAY_STORE_URL = `https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE_ID}`
 export const PLAY_STORE_LIVE = false
+
+// Google Play internal test link. Shown in place of the store listing until PLAY_STORE_LIVE is true.
+// Testers must be on the internal testing list in Play Console and open the link with that Google account.
+export const PLAY_INTERNAL_TEST_URL = "https://play.google.com/apps/internaltest/4701396010573219214"
