@@ -11,7 +11,7 @@ Built with Astro and Starlight, with the shared HagiLight theme. Two locales: `z
 | `src/pages/` | Landing pages (`index.astro`, `en-US/index.astro`) |
 | `src/components/Landing.astro` | Landing page, copy for both locales |
 | `src/content/docs/` | Docs and blog: `zh-CN` at the root, `en-US` under `en-US/` |
-| `src/i18n/locales/` | UI strings (YAML); `src/i18n/generated/` is generated, do not edit |
+| `src/i18n/locales/` | UI strings (YAML); `src/i18n/generated/docs-locale-resources.mjs` is generated from them by `pnpm run i18n:generate` and committed, do not edit it by hand |
 | `site.config.mjs` | Site domain, repository links and the Google Play link |
 
 ## Commands
