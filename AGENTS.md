@@ -6,6 +6,19 @@ Inherits all behavior from `/AGENTS.md` at the monorepo root. Local rules extend
 
 This repository is the documentation site of Image Widget (`repos/image-widget`), built with Astro and Starlight. The site infrastructure was replicated from `repos/ModSift.Docs`; the content, landing page and links are Image Widget's own. See `README.md` for the layout and commands.
 
+## Commands
+
+```bash
+pnpm install
+pnpm run dev              # http://localhost:31275
+pnpm run build            # static site in dist/
+pnpm run build:ci         # build plus the blog and analytics checks (CI gate)
+pnpm run typecheck
+pnpm run i18n:check       # locale audit, doctor and generated-resource check
+pnpm run check:registry   # registry neutrality (also run in CI)
+pnpm run test:sidebar && pnpm run test:warm-deployment-domains   # unit tests run in CI
+```
+
 ## Rules
 
 - All outbound product links (repository, releases, issues, Google Play) live in `site.config.mjs`. Pages import them; do not write the addresses in pages.
