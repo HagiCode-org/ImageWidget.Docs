@@ -1,0 +1,29 @@
+# Image Widget Docs
+
+> Image Widget 的产品文档、快速开始、使用指南与博客。
+
+## Overview
+
+- [Image Widget：把要出示的图片放到主屏幕上](https://imagewidget.hagicode.com/)
+- [常见问题 | Image Widget 文档](https://imagewidget.hagicode.com/faq/): Image Widget 的常见问题。
+- [产品概览 | Image Widget 文档](https://imagewidget.hagicode.com/product-overview/): Image Widget 做什么、适合谁、有哪些功能，以及目前的限制。
+- [版本更新说明 | Image Widget 文档](https://imagewidget.hagicode.com/release-notes/): Image Widget 的版本记录。
+
+## User Guide
+
+- [选择和管理图片 | Image Widget 文档](https://imagewidget.hagicode.com/user-guide/manage-images/): 选择最多 10 张图片，命名、选择色带、排序、替换和删除。
+- [隐私 | Image Widget 文档](https://imagewidget.hagicode.com/user-guide/privacy/): Image Widget 如何处理你的图片和扫描内容。
+- [二维码扫描 | Image Widget 文档](https://imagewidget.hagicode.com/user-guide/qr-scanner/): 用相机或相册里的图片读取二维码，查看最近 10 次扫描。
+
+## Blog
+
+- [博客 | Image Widget 文档](https://imagewidget.hagicode.com/blog/): Image Widget 文档：如何选择图片、把小组件添加到 Android 主屏幕，以及如何使用二维码扫描。
+- [Image Widget 文档站上线 | Image Widget 文档](https://imagewidget.hagicode.com/blog/2026-12-15-welcome/): Image Widget 文档站已经建立，本文介绍它包含哪些页面，以及怎样开始使用。
+
+## Quick Start
+
+- [安装并添加小组件 | Image Widget 文档](https://imagewidget.hagicode.com/quick-start/install-and-add-widget/): 安装 Image Widget，选择图片，把小组件添加到 Android 主屏幕。
+
+## Optional
+
+- [en-US](https://imagewidget.hagicode.com/en-US/)
