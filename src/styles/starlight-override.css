@@ -1,3 +1,30 @@
 /* ImageWidget docs: Starlight overrides.
-   Colours come from the shared HagiLight theme picker (Forest by default), so this site sets no accent palette of its own.
-   Add site-specific rules here only when a page needs one. */
+   The palette comes from the shared HagiLight theme picker. Forest is the default and is mapped here from the
+   @hagicode/ui tokens; Ocean and Sakura keep their own palettes. Brand colour: brand-tokens.css. */
+@import "@hagicode/ui/theme.css";
+@import "./brand-tokens.css";
+
+/* Forest mapped from the tokens. HagiLight sets Forest with (0,3,0) selectors. These add a `dark` class or a
+   :not(.dark), so they are (0,4,0) and win whatever the stylesheet order. They match Forest only (data-hagilight-theme),
+   so Ocean, Sakura and the stock Starlight palette keep their own values. The `dark` class is set by
+   src/scripts/theme-mode.mjs from data-theme. Starlight has no radius variable for most components; the search panel
+   is the one it exposes, so only that corner value is mapped. */
+:root[data-hagilight-theme="forest"][data-theme="light"]:not(.dark),
+:root[data-hagilight-theme="forest"][data-theme="dark"].dark {
+  --sl-search-corners: var(--radius);
+  --sl-shadow-sm: var(--shell-panel-shadow);
+  --sl-shadow-md: var(--shell-panel-shadow);
+  --sl-shadow-lg: var(--shell-panel-shadow);
+  --sl-color-white: var(--foreground);
+  --sl-color-black: var(--background);
+  --sl-color-gray-1: color-mix(in oklab, var(--foreground) 93%, var(--background));
+  --sl-color-gray-2: color-mix(in oklab, var(--foreground) 80%, var(--background));
+  --sl-color-gray-3: color-mix(in oklab, var(--foreground) 66%, var(--background));
+  --sl-color-gray-4: color-mix(in oklab, var(--foreground) 45%, var(--background));
+  --sl-color-gray-5: color-mix(in oklab, var(--foreground) 22%, var(--background));
+  --sl-color-gray-6: color-mix(in oklab, var(--foreground) 8%, var(--background));
+  --sl-color-gray-7: color-mix(in oklab, var(--foreground) 3%, var(--background));
+  --sl-color-accent-low: color-mix(in oklab, var(--primary) 16%, var(--background));
+  --sl-color-accent: var(--primary-text);
+  --sl-color-accent-high: color-mix(in oklab, var(--primary-text) 70%, var(--foreground));
+}

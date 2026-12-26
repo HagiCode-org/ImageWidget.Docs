@@ -1,0 +1,15 @@
+/* Image Widget brand colour: the green the home page used before the tokens were adopted (light #2f6b4f, dark #6fcf9d).
+   Import after @hagicode/ui/theme.css. Set in both :root and .dark, because theme.css sets the accent in both. */
+:root {
+  --primary: #2f6b4f;
+  --primary-text: #2f6b4f;
+  --primary-foreground: #ffffff;
+  --ring: #2f6b4f;
+}
+
+.dark {
+  --primary: #6fcf9d;
+  --primary-text: #6fcf9d;
+  --primary-foreground: #0b130e;
+  --ring: #6fcf9d;
+}

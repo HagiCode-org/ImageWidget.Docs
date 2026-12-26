@@ -5,6 +5,7 @@ import type { ImageMetadata } from "astro"
 import logo from "../assets/logo.png"
 import { ISSUES_URL, PLAY_INTERNAL_TEST_URL, PLAY_STORE_LIVE, PLAY_STORE_URL, RELEASES_URL, REPO_URL } from "../../site.config.mjs"
 import "../styles/home.css"
+import { THEME_MODE_SCRIPT } from "../scripts/theme-mode.mjs"
 
 interface Props {
   locale: "zh-CN" | "en-US"
@@ -99,6 +100,7 @@ const shotNames = ["01-first-run", "02-my-set", "03-edit-image", "04-dark-mode"]
     <link rel="icon" href={`${base}favicon.png`} type="image/png" />
     <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
     <link rel="alternate" hreflang={zh ? "en-US" : "zh-CN"} href={alternate} />
+    <script is:inline set:html={THEME_MODE_SCRIPT}></script>
   </head>
   <body>
     <header class="top">

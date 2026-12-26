@@ -9,6 +9,7 @@ import { hagilight as hagilightDiscovery } from "@hagicode/hagilight/integration
 
 import starlightBlog from "./src/integrations/starlight-blog-no-tags/index.mjs"
 import { DOCS_SIDEBAR } from "./src/config/sidebar.ts"
+import { THEME_MODE_SCRIPT } from "./src/scripts/theme-mode.mjs"
 import { BLOG_UI_TRANSLATIONS, DOCS_LOCALE_RESOURCES, DOCS_LOCALES } from "./src/i18n/generated/docs-locale-resources.mjs"
 import { ISSUES_URL, REPO_URL, SITE_BASE, SITE_URL } from "./site.config.mjs"
 
@@ -65,7 +66,11 @@ export default defineConfig({
       favicon: "/favicon.png",
       // One logo everywhere: the Image Widget app icon.
       logo: { src: "./src/assets/logo.png", alt: "Image Widget" },
-      head: [{ tag: "link", attrs: { rel: "apple-touch-icon", href: `${SITE_BASE.replace(/\/$/, "")}/apple-touch-icon.png` } }],
+      head: [
+        { tag: "link", attrs: { rel: "apple-touch-icon", href: `${SITE_BASE.replace(/\/$/, "")}/apple-touch-icon.png` } },
+        // Sets the `dark` class that the @hagicode/ui tokens use, from data-theme (see src/scripts/theme-mode.mjs).
+        { tag: "script", content: THEME_MODE_SCRIPT },
+      ],
       defaultLocale: "root",
       locales: DOCS_LOCALE_CONFIG,
       sidebar: DOCS_SIDEBAR,
