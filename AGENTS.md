@@ -25,6 +25,7 @@ pnpm run test:sidebar && pnpm run test:warm-deployment-domains   # unit tests ru
 - The Google Play listing is not published yet (`PLAY_STORE_LIVE = false`); until it is, the pages link to the internal test (`PLAY_INTERNAL_TEST_URL`). Do not describe the app as available on Google Play until it is, and flip the flag only when the listing is live.
 - Product facts come from `repos/image-widget` (`README.md`, `PRODUCT.md`, `docs/play-store/`). Do not invent features.
 - Chinese is the content baseline (root route); add the matching `en-US` page under `src/content/docs/en-US/`.
+- Colours come from the `@hagicode/ui` tokens. The brand colour is set in `src/styles/brand-tokens.css`, which both `src/styles/home.css` (landing page) and `src/styles/starlight-override.css` (Forest theme) import. Dark tokens apply under the `.dark` class, set by the script in `src/scripts/theme-mode.mjs`; `astro.config.mjs` and `Landing.astro` both inject it.
 - The production domain is `imagewidget.hagicode.com` (`SITE_URL`), see Deployment below. Local Coolify is not used for this site; the `Dockerfile` and `.dockerignore` are the replication source's static-site image and may be removed.
 - Never commit a registry mirror URL (`pnpm run check:registry`).
 
