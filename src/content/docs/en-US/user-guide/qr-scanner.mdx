@@ -5,11 +5,25 @@ sidebar:
   order: 2
 ---
 
-The app's second tab is a QR scanner.
+The app's second tab, "Scan", is a QR scanner. It reads QR codes only. The system Back button returns to "Set".
 
-- **Camera**: point it at someone else's QR code. The result is added to a list of your last 10 scans.
-- **From your photos**: pick a picture of a QR code to read it.
-- **Web links**: the host is shown, and the link opens after a short hold, with a Cancel button.
-- **Anything else**: shown as text and never opened.
+## Read a code
+
+- **Camera**: point it at someone else's QR code. A torch switch sits at the bottom of the camera view. If the camera cannot start, tap "Try again".
+- **From your photos**: pick a picture of a QR code. The app tells you if it finds no code in it.
 
 Pictures from the camera or the photo library are only decoded. They are not saved or sent anywhere.
+
+## The result
+
+The result card shows the full content that was read. The camera reads the next code after you tap "Scan again".
+
+- **Web links**: only an `http` or `https` address with no spaces counts as a link. The card shows the host (without `www.` or the port) and the link **opens by itself** after about 1.5 seconds; tap "Cancel" to stop it. Afterwards you can "Open again" or "Copy". The app tells you if nothing on the phone can open it.
+- **Anything else**: shown as text that you can copy, and never opened.
+
+## Recent scans
+
+The app keeps your last 10 scans on the device, newest first. Scanning the same content again moves it to the top instead of adding a copy.
+
+- Tap an entry to see it again. If it is a link, it **opens immediately**.
+- Delete entries one by one, or use "Clear all".

@@ -85,7 +85,7 @@ export default defineConfig({
             overrides: {
               github: { href: REPO_URL },
               issueFeedback: { href: ISSUES_URL },
-              support: { href: "/faq/" },
+              support: { href: { "zh-CN": "/faq/", "en-US": "/en-US/faq/" } },
             },
             removeLinks: {
               // Install and download links of the parent product; the shared footer brand block takes its buttons from these.

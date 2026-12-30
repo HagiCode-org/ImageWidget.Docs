@@ -7,10 +7,33 @@ sidebar:
 
 Open the app. "My set" shows a widget preview and the list of chosen images.
 
-- **Add**: pick images from the system photo picker, up to 10. The widget shows exactly this set, not your whole library.
-- **Edit**: open an image's edit sheet to rename it, pick a band colour, reorder, replace or remove it.
-- **Names and colour bands**: tell the images apart at a glance in the list.
-- **Switch**: tap `<` or `>` on the widget; it wraps around at the ends and works without the app running.
-- **Resize**: long-press the widget to resize it. Wide, tall, square and tiny sizes all work, and images keep their aspect ratio.
+## Add images
+
+- Tap "Choose images" or "Add images" and pick from the system photo picker, up to 10. The widget shows exactly this set, not your whole library.
+- Images are added in the order you select them. With 10 in the set the button is disabled until you remove one. If some images cannot be added, the app says how many.
+- The default name is the file name without its extension. A file with no name, or a name made of digits only, becomes "Image n". Names hold up to 40 characters.
+- The app assigns one of 5 band colours automatically: unused colours first, repeating after 5 images.
+
+## Preview and list
+
+- The preview switches between "Wide", "Tall" and "Tiny" layouts. Its arrows also change the image the widget shows.
+- Each row in the list shows the position, pixel size and stored size (KB). The current image is marked "Showing on the widget".
+
+## Edit
+
+Tap an image in the list to open its edit sheet:
+
+- Rename it, pick a band colour, or move it up or down.
+- **Replace image**: the name and band colour stay.
+- **Remove**: you have 5 seconds to tap "Undo". If another notice appears in that time (for example, you remove a second image), the earlier removal can no longer be undone.
+
+## The widget
+
+- Only `<` and `>` respond to taps; tapping the image does nothing. Switching wraps around at the ends and works without the app running.
+- Long-press the widget to resize it. The layout follows the size and images keep their aspect ratio:
+  - When the width is at least 1.6 times the height, the arrows sit on either side of the image.
+  - At other sizes the arrows sit under the image with "n / N" between them.
+  - When the shorter side is under 110dp the arrows are smaller. Neither the wide nor the tiny layout shows "n / N".
+- The widget background is always dark.
 
 Images are downscaled on the device and kept in the app's own storage. See [Privacy](/en-US/user-guide/privacy/).
