@@ -1,9 +1,10 @@
 ---
+import Header from "@hagicode/hagilight/Header"
 import QQGroup from "@hagicode/hagilight-core/QQGroup"
 import { Image } from "astro:assets"
 import type { ImageMetadata } from "astro"
 import logo from "../assets/logo.png"
-import { ISSUES_URL, PLAY_INTERNAL_TEST_URL, PLAY_STORE_LIVE, PLAY_STORE_URL, RELEASES_URL, REPO_URL } from "../../site.config.mjs"
+import { ISSUES_URL, PLAY_INTERNAL_TEST_URL, PLAY_STORE_LIVE, PLAY_STORE_URL, RELEASES_URL, REPO_URL, SITE_URL } from "../../site.config.mjs"
 import "../styles/home.css"
 import { THEME_MODE_SCRIPT } from "../scripts/theme-mode.mjs"
 
@@ -30,7 +31,6 @@ const copy = zh
       lang: "zh-CN",
       title: "Image Widget：把要出示的图片放到主屏幕上",
       description: "Image Widget 是一个 Android 主屏幕小组件：挑选最多 10 张图片，点一下 < 或 > 就能切换。二维码、名片、车票都能一眼找到。",
-      switchLabel: "English",
       eyebrow: "Android 主屏幕小组件",
       heading: "把要出示的图片放到主屏幕上，一键切换",
       lead: "挑选最多 10 张图片：领英或微信二维码、名片、车票、海报。小组件只显示这些图片，点 < 或 > 切换，不用先打开相册或应用。",
@@ -61,7 +61,6 @@ const copy = zh
       lang: "en-US",
       title: "Image Widget: the image you need, on your home screen",
       description: "Image Widget is an Android home-screen widget. Pick up to 10 images and tap < or > to switch: a QR code, a business card, a ticket.",
-      switchLabel: "简体中文",
       eyebrow: "Android home-screen widget",
       heading: "The image you need to show, one tap away",
       lead: "Hand-pick up to 10 images: a LinkedIn or WeChat QR code, a business card, a ticket, a poster. The widget shows exactly those. Tap < or > to switch, with no gallery to open and no app to launch first.",
@@ -103,16 +102,17 @@ const shotNames = ["01-first-run", "02-my-set", "03-edit-image", "04-dark-mode"]
     <script is:inline set:html={THEME_MODE_SCRIPT}></script>
   </head>
   <body>
-    <header class="top">
-      <a class="brand" href={docsBase}>
-        <Image src={logo} alt="" width={32} height={32} />
-        <span>Image Widget</span>
-      </a>
-      <nav>
-        <a href={`${docsBase}product-overview/`}>{copy.docs}</a>
-        <a href={alternate} hreflang={zh ? "en-US" : "zh-CN"}>{copy.switchLabel}</a>
-      </nav>
-    </header>
+    <Header
+      locale={locale}
+      brand={{ name: "Image Widget", logo: logo.src, href: docsBase }}
+      nav={[{ href: `${docsBase}product-overview/`, label: copy.docs }]}
+      languages={[
+        { lang: "zh-CN", href: base },
+        { lang: "en-US", href: `${base}en-US/` },
+      ]}
+      links={{ siteId: "image-widget", siteUrl: SITE_URL, overrides: { github: { href: REPO_URL } } }}
+      class="site-header"
+    />
     <main>
       <section class="hero">
         <div class="hero-text">
